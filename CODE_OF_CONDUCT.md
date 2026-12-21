@@ -34,4 +34,4 @@ It also lists expected behavior and unacceptable behavior, as well as a way to r
 
 ## Anti-trust
 
-Do not discuss pricing, rate-setting, market allocation, or refusals to deal. See GOVERNANCE.md.
+Do not discuss pricing, rate-setting, market allocation, or refusals to deal. 
